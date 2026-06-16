@@ -1,5 +1,6 @@
 {
     "name": "Vector Mayhem ",
+    "version": "1.0.0",
     "description": "Play as Vector, a laser-eyed hero battling waves of enemies and a giant skull boss. Collect eyedrops to keep your powers active and save the city.",
     "dependencies": {
         "device": "*",
